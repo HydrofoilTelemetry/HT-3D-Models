@@ -1,0 +1,3 @@
+HT_F50T web showcase
+Upload index.html and all GLB files together to a GitHub Pages directory. Enable Pages, then use Google Sites > Insert > Embed > By URL and paste the published index URL. The viewer loads Google's model-viewer library over HTTPS. For local testing serve the folder over HTTP (direct file opening may block GLB loading).
+Source: HT_F50T_Lowered_Jib_Clews_WorkVehicle.zip, Solid.3ds and original Hull.dds/Sails.dds team skins. Static raw geometry pose, J1 only, no animated crew or VSK runtime foil/sail deformation. Browser appearance may differ from VSK. Browser rendering has not been tested in this environment.
