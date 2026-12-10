@@ -1,0 +1,1 @@
+HT_Raven111 website showcase. Static December 3 Tack Foils Test source geometry with December 4 skins. Genoa and mainsail displayed. Upload folder to GitHub Pages. Browser requires internet for model-viewer. Not browser tested.
