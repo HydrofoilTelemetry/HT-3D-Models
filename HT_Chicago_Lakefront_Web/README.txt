@@ -1,0 +1,1 @@
+Upload index.html and venue.glb into HT_Chicago_Lakefront_Web in HT-3D-Models. Source: City and Collision WorkVehicle. Mapping © OpenStreetMap contributors https://www.openstreetmap.org/copyright. No course overlays. Browser rendering untested. Release button points to general VSK5 releases.
