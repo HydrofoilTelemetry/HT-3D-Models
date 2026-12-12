@@ -1,0 +1,1 @@
+Upload index.html and venue.glb into HT_Ilhabela_Web in HT-3D-Models. Source: Ilhabela Single Hull WorkVehicle(1). No course overlays. Browser rendering untested. Release button points to general VSK5 releases.
