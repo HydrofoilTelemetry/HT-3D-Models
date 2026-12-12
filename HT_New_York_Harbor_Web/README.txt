@@ -1,0 +1,1 @@
+Upload index.html, venue.part1 and venue.part2 into HT_New_York_Harbor_Web in HT-3D-Models. The browser joins both binary chunks into the original GLB. No course overlays. Venue releases button links to general releases until exact URL supplied. City preset targets tallest vertex. Browser rendering untested.
