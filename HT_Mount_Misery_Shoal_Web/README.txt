@@ -1,0 +1,1 @@
+Upload index.html and venue.glb into HT_Mount_Misery_Shoal_Web in HT-3D-Models. Source: Mount_Misery_Full_Sound_Hull_WorkVehicle.zip. No course overlays. Browser rendering untested. Release button points to general VSK5 releases.
