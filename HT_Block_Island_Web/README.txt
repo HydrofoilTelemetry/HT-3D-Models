@@ -1,0 +1,1 @@
+Upload index.html and venue.glb into HT_Block_Island_Web in HT-3D-Models. Source: Block_Island_RI_Inland_Lift_WorkVehicle.zip. No course overlays. Browser rendering untested. Release button points to general VSK5 releases.
