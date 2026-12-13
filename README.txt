@@ -1,0 +1,1 @@
+Upload HT_F35_Web to HT-3D-Models. R5 WorkVehicle Hull mesh and original USA Lightning Hull.dds. Static display; no banking animation or game physics. Browser not tested.
